@@ -1,0 +1,76 @@
+nav{
+  display:flex;
+  justify-content: center;
+}
+
+img{
+  height:70px;
+  width: 70px;
+ 
+  align-self: center;
+}
+.container{
+  max-width:955px;
+  background-color: red;
+  margin:auto;
+  height:60vh;
+  padding:30px;
+  overflow-y: auto;
+  margin-bottom:20px;
+}
+
+.message{
+ background-color: grey;
+ width:24%;
+ padding:10px;
+ margin:17px 2px;
+ border :2px solid black;
+ border-radius:10px;
+
+
+}
+.left{
+ float:left;
+ clear:both;
+}
+.right{
+float:right;
+clear:both;
+}
+.send{
+
+  display:flex;
+  justify-content: center;
+  margin-top:10px;
+  width:100vw;
+  height:100px;
+
+
+}
+body{
+  height:100vh;
+  background-color: grey;
+}
+#send-container{
+
+ max-width:985px;
+ width:100%;
+ display:block;
+ margin:auto;
+ 
+
+}
+#messageInp{
+  width:192px;
+  border:2px solid black;
+  border-radius:10px;
+  padding:2px;
+  margin:2px;
+}
+.btn{
+  cursor: pointer;
+  border:2 px solid black;
+  border-radius:6px;
+  height:34px;
+  padding:10px;
+}
